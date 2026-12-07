@@ -34,9 +34,9 @@ void setup() {
   Serial.println(F("RC stepper ready: D2 RC, D4 MODE, D9 STEP, D8 DIR"));
   pinMode(RC,INPUT);
   pinMode(MODE,INPUT_PULLUP);
-  digitalWrite(STEP,HIGH);
+  digitalWrite(STEP,LOW);
   digitalWrite(DIR,HIGH);
-  motor.setPinsInverted(false,true,false);
+  motor.setPinsInverted(false,false,false);
   motor.enableOutputs();
   motor.setMaxSpeed(SPEED);
   motor.setAcceleration(ACCEL);
