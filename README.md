@@ -7,9 +7,10 @@ PlatformIO, Arduino framework, 16 MHz. Build: `pio run`; upload: `pio run -t upl
 | D2 | RC PWM signal |
 | GND | RC ground and switch |
 | D4 | Switch to GND (position mode); open (rotation mode) |
-| D9 | PUL- |
-| D8 | DIR- |
-| 5V | PUL+ and DIR+ |
+| D9 | PUL+ (STEP) |
+| D8 | DIR+ |
+| GND | PUL- and DIR- (common cathode) |
+| D7 | Reserved EN; leave disconnected |
 
 ENA disconnected for standard DM556; confirm driver input voltage/current and use a suitable buffer if needed. Use 5 V input setting, if present. Set 1600 pulses/rev on driver and rated motor current. Motor supply separate. Do not connect motor while energized.
 
